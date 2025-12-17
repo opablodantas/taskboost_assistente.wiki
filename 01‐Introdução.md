@@ -29,7 +29,7 @@ O TaskBoost surgiu de um gatilho criativo onde os colaboradores viam a necessida
 
 Os principais desafios identificados foram:
 
-### 🔍 Falta de Centralização da Informação
+### Falta de Centralização da Informação
 
 As informações relevantes estavam espalhadas em documentos, PDFs e materiais internos, dificultando o acesso rápido e consistente.
 
