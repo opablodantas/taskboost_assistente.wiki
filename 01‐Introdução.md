@@ -1,6 +1,6 @@
 # TaskBoost – Assistente Virtual Inteligente para Automatização de Atendimento
 
-## Introdução
+## 1.1-Introdução
 
 O **TaskBoost** é um assistente virtual inteligente desenvolvido para centralizar, automatizar e otimizar o acesso a informações institucionais de uma empresa por meio de linguagem natural. A solução utiliza **Inteligência Artificial Generativa**, busca semântica em documentos e com uma interface web interativa, permitindo que usuários tirem dúvidas de forma rápida, clara e confiável, sem depender de atendimentos manuais repetitivos.
 
@@ -10,7 +10,7 @@ O sistema foi projetado para atuar como um **representante virtual da empresa**,
 
 ---
 
-## Objetivo do Projeto
+## 1.2-Objetivo do Projeto
 
 O principal objetivo do TaskBoost é **reduzir o trabalho repetitivo**, **diminuir gargalos operacionais** e **democratizar o acesso à informação corporativa**, oferecendo um canal único e inteligente de atendimento automatizado.
 
@@ -23,7 +23,7 @@ O projeto busca:
 
 ---
 
-## Contexto da Criação
+## 1.3-Contexto da Criação
 
 O TaskBoost surgiu de um gatilho criativo onde os colaboradores viam a necessidade de lidar com um problema comum em pequenos e médios negócios: **a dependência excessiva de pessoas para responder perguntas simples e repetitivas** sobre serviços, processos internos e funcionamento da empresa.
 
@@ -47,7 +47,7 @@ Respostas variavam de pessoa para pessoa, aumentando o risco de informações in
 
 ---
 
-## Solução Proposta
+## 1.4-Solução Proposta
 
 O TaskBoost Assistente foi desenvolvido para atuar como um **assistente virtual corporativo**, capaz de responder perguntas de forma automática e confiável, utilizando um modelo de **RAG (Retrieval-Augmented Generation)**.
 
@@ -71,7 +71,7 @@ Manter um tom profissional, amigável e natural, simulando um atendimento humano
 
 ---
 
-## Adaptabilidade do Projeto
+## 1.5-Adaptabilidade do Projeto
 
 ### Filosofia de Design
 
@@ -112,6 +112,6 @@ A aplicação conta com temas claro e escuro e pode ser adaptada visualmente con
 
 ---
 
-## Visão Geral do Impacto
+## 1.6-Visão Geral do Impacto
 
 O TaskBoost Assistente transforma documentos estáticos em um **canal ativo de conhecimento**, reduzindo esforço humano, aumentando produtividade e oferecendo uma experiência moderna de atendimento baseada em Inteligência Artificial.
